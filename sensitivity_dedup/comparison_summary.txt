@@ -1,0 +1,64 @@
+## Macro-F1 (mean over 5 outer folds) / n features
+(whitespace collapsed; Main = 64 columns, rows as distributed; A = 51 unique columns, same rows; B = 51 unique columns, deduplicated rows)
+model cond Main Main_p A A_p B B_p
+RF Full 0.875 64.0 0.875 51.0 0.822 51.0
+RF RFE 0.875 32.0 0.872 25.0 0.822 25.0
+RF FARI 0.874 54.4 0.874 42.4 0.822 39.0
+XGB Full 0.885 64.0 0.885 51.0 0.835 51.0
+XGB RFE 0.882 32.0 0.882 25.0 0.829 25.0
+XGB FARI 0.883 54.8 0.883 43.4 0.833 42.0
+LGBM Full 0.885 64.0 0.885 51.0 0.837 51.0
+LGBM RFE 0.881 32.0 0.878 25.0 0.829 25.0
+LGBM FARI 0.884 54.0 0.883 44.0 0.835 45.8
+LR Full 0.725 64.0 0.724 51.0 0.711 51.0
+LR RFE 0.715 32.0 0.713 25.0 0.689 25.0
+LR FARI 0.723 56.8 0.723 45.4 0.708 45.8
+
+## FARI minus Full, FARI minus RFE (mean dF1) and Holm p / lower bound
+-- Main (64 feat, rows as distributed)
+model comparator mean_diff boot_lower p_holm non_inferior
+LGBM Full -0.0002 -0.0018 0.0008 True
+LGBM RFE 0.0030 0.0022 0.0008 True
+LR Full -0.0021 -0.0024 0.0008 True
+LR RFE 0.0076 0.0063 0.0008 True
+RF Full -0.0007 -0.0021 0.0008 True
+RF RFE -0.0004 -0.0027 0.0008 True
+XGB Full -0.0019 -0.0041 0.0008 True
+XGB RFE 0.0017 -0.0001 0.0008 True
+min Holm p over all tests: 0.75 n significant: 0
+-- A (51 unique feat, same rows)
+model comparator mean_diff boot_lower p_holm non_inferior
+LGBM Full -0.0015 -0.0024 0.0008 True
+LGBM RFE 0.0048 0.0025 0.0008 True
+LR Full -0.0019 -0.0029 0.0008 True
+LR RFE 0.0094 0.0042 0.0008 True
+RF Full -0.0016 -0.0024 0.0008 True
+RF RFE 0.0012 -0.0007 0.0008 True
+XGB Full -0.0026 -0.0032 0.0008 True
+XGB RFE 0.0006 -0.0011 0.0008 True
+min Holm p over all tests: 0.75 n significant: 0
+-- B (51 unique feat, deduplicated rows)
+model comparator mean_diff boot_lower p_holm non_inferior
+LGBM Full -0.0017 -0.0029 0.0008 True
+LGBM RFE 0.0060 0.0019 0.0008 True
+LR Full -0.0022 -0.0036 0.0008 True
+LR RFE 0.0194 0.0167 0.0008 True
+RF Full -0.0003 -0.0017 0.0008 True
+RF RFE 0.0003 -0.0015 0.0008 True
+XGB Full -0.0017 -0.0035 0.0008 True
+XGB RFE 0.0040 0.0011 0.0008 True
+min Holm p over all tests: 0.75 n significant: 0
+
+## Selected tau (FARI), counts
+Main {0.1: 13, 0.2: 7}
+A {0.1: 13, 0.2: 7}
+B {0.1: 12, 0.2: 5, 0.3: 3}
+
+## Top-10 FARI features (mean raw FARI over folds) and VIF stats
+Main top10: domain_ngram_entropy, vowel_ratio, //, consonant_ratio, abnormal_url, path_entropy, avg_subdomain_len, digit_ratio, subdomain_count, avg_token_length
+Main: VIF median 1.04, IQR 1.00-5.86, max 992.9; features with VIF>10: 13
+A top10: domain_ngram_entropy, vowel_ratio, //, consonant_ratio, abnormal_url, path_entropy, avg_subdomain_len, digit_ratio, subdomain_count, avg_token_length
+A: VIF median 2.66, IQR 1.62-9.74, max 992.9; features with VIF>10: 13
+B top10: domain_ngram_entropy, vowel_ratio, //, consonant_ratio, path_entropy, abnormal_url, avg_subdomain_len, subdomain_count, having_ip_address, digit_ratio
+B: VIF median 2.28, IQR 1.60-5.33, max 704.0; features with VIF>10: 12
+top-10 overlap: main vs A 10, main vs B 9, A vs B 9
