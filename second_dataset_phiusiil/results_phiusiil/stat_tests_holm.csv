@@ -1,0 +1,13 @@
+model,A,B,mean_diff,mean_diff_ci_low,mean_diff_ci_high,cliffs_delta,cliffs_delta_ci_low,cliffs_delta_ci_high,p_raw,p_holm,significant_holm,ci_level,boot_B
+RF,FARI,Full,0.0,0.0,0.0001,0.2,0.0,0.6,0.3173,1.0,False,0.95,2000
+RF,FARI,RFE,0.0,0.0,0.0001,0.2,0.0,0.6,0.3173,1.0,False,0.95,2000
+RF,RFE,Full,0.0,0.0,0.0,0.0,-0.4,0.4,1.0,1.0,False,0.95,2000
+XGB,FARI,Full,0.0,0.0,0.0,0.0,-0.4,0.4,1.0,1.0,False,0.95,2000
+XGB,FARI,RFE,0.0,0.0,0.0,0.0,-0.4,0.6,1.0,1.0,False,0.95,2000
+XGB,RFE,Full,0.0,0.0,0.0,0.0,-0.4,0.4,1.0,1.0,False,0.95,2000
+LGBM,FARI,Full,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False,0.95,2000
+LGBM,FARI,RFE,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False,0.95,2000
+LGBM,RFE,Full,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False,0.95,2000
+LR,FARI,Full,0.0,-0.0001,0.0001,-0.28,-1.0,0.44,1.0,1.0,False,0.95,2000
+LR,FARI,RFE,0.0001,-0.0001,0.0002,0.2,-0.6,1.0,0.3125,1.0,False,0.95,2000
+LR,RFE,Full,-0.0001,-0.0002,0.0,-0.24,-1.0,0.44,0.1797,1.0,False,0.95,2000

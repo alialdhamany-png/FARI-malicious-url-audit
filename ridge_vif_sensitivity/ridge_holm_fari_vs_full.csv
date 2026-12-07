@@ -1,0 +1,5 @@
+model,mean_diff_orig,p_holm_orig,mean_diff_ridge,mean_diff_ci_low,mean_diff_ci_high,p_holm_ridge
+RF,-0.0007,1.0,-0.0002,-0.0019,0.0014,1.0
+XGB,-0.0019,1.0,-0.0014,-0.0037,0.0009,1.0
+LGBM,-0.0002,1.0,-0.0014,-0.0026,-0.0002,0.875
+LR,-0.0021,0.75,-0.0021,-0.0024,-0.0018,0.75

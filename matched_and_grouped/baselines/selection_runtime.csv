@@ -1,0 +1,6 @@
+,seconds_selection_step
+FARI,4.28
+MI-topk,3.39
+RF-importance-topk,0.5
+mRMR,3.41
+RFE,2.26

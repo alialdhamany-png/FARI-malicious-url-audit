@@ -1,0 +1,9 @@
+variant,model,pairs_both_retained,pairs_one_retained,pairs_both_dropped,pairs_total,selection_reconstruction_ok
+original (pinv VIF),RF,52,6,7,65,True
+original (pinv VIF),XGB,52,8,5,65,True
+original (pinv VIF),LGBM,52,7,6,65,True
+original (pinv VIF),LR,55,6,4,65,True
+ridge VIF (w=0.01),RF,50,5,10,65,True
+ridge VIF (w=0.01),XGB,49,3,13,65,True
+ridge VIF (w=0.01),LGBM,52,3,10,65,True
+ridge VIF (w=0.01),LR,55,6,4,65,True

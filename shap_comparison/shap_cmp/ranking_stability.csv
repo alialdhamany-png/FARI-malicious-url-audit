@@ -1,0 +1,3 @@
+method,jaccard_top20,jaccard_retained,mean_pairwise_kendall
+FARI,0.897,0.886,0.912
+SHAP,0.962,0.931,0.946

@@ -1,0 +1,20 @@
+0 14 {'fold': 0, 'k': 58, 'kendall_tau_FARI_SHAP': 0.43515099176833866, 'jaccard_top10': 0.3333333333333333, 'jaccard_top20': 0.3333333333333333, 'jaccard_retained': 0.8412698412698413, 'f1_FARI': 0.8889158226705366, 'f1_SHAPtopk': 0.8884821800686604, 'secs': 13.93724775314331, 'dup_pairs_mean_share_of_copy': 0.0, 'dup_pairs_both_in_SHAP_topk': 8, 'dup_pairs_both_in_FARI_retained': 11}
+1 13 {'fold': 1, 'k': 52, 'kendall_tau_FARI_SHAP': 0.46944007443113717, 'jaccard_top10': 0.25, 'jaccard_top20': 0.42857142857142855, 'jaccard_retained': 0.7049180327868853, 'f1_FARI': 0.8770311152843449, 'f1_SHAPtopk': 0.877521968753355, 'secs': 12.79101300239563, 'dup_pairs_mean_share_of_copy': 0.0, 'dup_pairs_both_in_SHAP_topk': 1, 'dup_pairs_both_in_FARI_retained': 10}
+2 13 {'fold': 2, 'k': 52, 'kendall_tau_FARI_SHAP': 0.4314738856730675, 'jaccard_top10': 0.25, 'jaccard_top20': 0.42857142857142855, 'jaccard_retained': 0.7049180327868853, 'f1_FARI': 0.8823903796804051, 'f1_SHAPtopk': 0.8802207107950559, 'secs': 12.914148569107056, 'dup_pairs_mean_share_of_copy': 0.0, 'dup_pairs_both_in_SHAP_topk': 1, 'dup_pairs_both_in_FARI_retained': 10}
+3 13 {'fold': 3, 'k': 56, 'kendall_tau_FARI_SHAP': 0.4469167458026595, 'jaccard_top10': 0.25, 'jaccard_top20': 0.3793103448275862, 'jaccard_retained': 0.7777777777777778, 'f1_FARI': 0.8874237922534879, 'f1_SHAPtopk': 0.8882679480078106, 'secs': 13.096145868301392, 'dup_pairs_mean_share_of_copy': 0.038461538461538464, 'dup_pairs_both_in_SHAP_topk': 5, 'dup_pairs_both_in_FARI_retained': 11}
+4 13 {'fold': 4, 'k': 52, 'kendall_tau_FARI_SHAP': 0.43123238161574834, 'jaccard_top10': 0.17647058823529413, 'jaccard_top20': 0.3793103448275862, 'jaccard_retained': 0.6774193548387096, 'f1_FARI': 0.8863350761571759, 'f1_SHAPtopk': 0.885003457272237, 'secs': 13.29764461517334, 'dup_pairs_mean_share_of_copy': 0.0, 'dup_pairs_both_in_SHAP_topk': 1, 'dup_pairs_both_in_FARI_retained': 10}
+fold                                2.0000
+k                                  54.0000
+kendall_tau_FARI_SHAP               0.4428
+jaccard_top10                       0.2520
+jaccard_top20                       0.3898
+jaccard_retained                    0.7413
+f1_FARI                             0.8844
+f1_SHAPtopk                         0.8839
+dup_pairs_mean_share_of_copy        0.0077
+dup_pairs_both_in_SHAP_topk         3.2000
+dup_pairs_both_in_FARI_retained    10.4000
+dtype: float64
+  method  jaccard_top20  jaccard_retained  mean_pairwise_kendall
+0   FARI          0.897             0.886                  0.912
+1   SHAP          0.962             0.931                  0.946

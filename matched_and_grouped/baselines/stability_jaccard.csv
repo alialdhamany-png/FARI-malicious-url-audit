@@ -1,0 +1,7 @@
+method,jaccard
+Corr-filter(|r|<0.95),1.0
+FARI,0.876
+MI-topk,0.863
+RF-importance-topk,0.943
+mRMR,0.94
+Random-k,0.744
