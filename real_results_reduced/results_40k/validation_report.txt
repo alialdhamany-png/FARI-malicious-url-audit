@@ -1,0 +1,25 @@
+          id                                                                       criterion verdict                                                                                    detail
+          V1                                                               dataset integrity    SKIP                                   no --data given: results are NOT evidence for the paper
+         V2a                                             5 outer folds per model x condition    PASS                                                                                       [5]
+         V2b                                                         4 models x 3 conditions    PASS                                     ['LGBM', 'LR', 'RF', 'XGB'] / ['FARI', 'Full', 'RFE']
+         V2c                                                  tau within the grid {0.1..0.9}    PASS                                                                                          
+     V3-LGBM                                             FARI keeps fewer features than Full    PASS                                                           FARI 54.0 vs Full 64 (RFE 32.0)
+     V4-LGBM                                         FARI non-inferior to Full (dF1 > -0.01)    PASS                                                    dF1=-0.0002, Holm p=1.000, delta=-0.04
+     V5-LGBM                                          FARI non-inferior to RFE (dF1 > -0.01)    PASS                                                    dF1=+0.0030, Holm p=0.750, delta=+0.52
+       V3-LR                                             FARI keeps fewer features than Full    PASS                                                           FARI 56.8 vs Full 64 (RFE 32.0)
+       V4-LR                                         FARI non-inferior to Full (dF1 > -0.01)    PASS                                                    dF1=-0.0021, Holm p=0.750, delta=-0.28
+       V5-LR                                          FARI non-inferior to RFE (dF1 > -0.01)    PASS                                                    dF1=+0.0076, Holm p=0.750, delta=+0.60
+       V3-RF                                             FARI keeps fewer features than Full    PASS                                                           FARI 54.4 vs Full 64 (RFE 32.0)
+       V4-RF                                         FARI non-inferior to Full (dF1 > -0.01)    PASS                                                    dF1=-0.0007, Holm p=1.000, delta=-0.04
+       V5-RF                                          FARI non-inferior to RFE (dF1 > -0.01)    PASS                                                    dF1=-0.0004, Holm p=1.000, delta=+0.12
+      V3-XGB                                             FARI keeps fewer features than Full    PASS                                                           FARI 54.8 vs Full 64 (RFE 32.0)
+      V4-XGB                                         FARI non-inferior to Full (dF1 > -0.01)    PASS                                                    dF1=-0.0019, Holm p=1.000, delta=-0.12
+      V5-XGB                                          FARI non-inferior to RFE (dF1 > -0.01)    PASS                                                    dF1=+0.0017, Holm p=1.000, delta=+0.20
+V6-LGBM-Full bootstrap non-inferiority of FARI vs Full (margin 0.01, Holm-adjusted p < 0.05)    PASS mean dF1=-0.0002, one-sided 95% lower bound=-0.0018 (t-bound -0.0024), Holm p=0.0008, K=5
+ V6-LGBM-RFE  bootstrap non-inferiority of FARI vs RFE (margin 0.01, Holm-adjusted p < 0.05)    PASS mean dF1=+0.0030, one-sided 95% lower bound=+0.0022 (t-bound +0.0020), Holm p=0.0008, K=5
+  V6-LR-Full bootstrap non-inferiority of FARI vs Full (margin 0.01, Holm-adjusted p < 0.05)    PASS mean dF1=-0.0021, one-sided 95% lower bound=-0.0024 (t-bound -0.0025), Holm p=0.0008, K=5
+   V6-LR-RFE  bootstrap non-inferiority of FARI vs RFE (margin 0.01, Holm-adjusted p < 0.05)    PASS mean dF1=+0.0076, one-sided 95% lower bound=+0.0063 (t-bound +0.0059), Holm p=0.0008, K=5
+  V6-RF-Full bootstrap non-inferiority of FARI vs Full (margin 0.01, Holm-adjusted p < 0.05)    PASS mean dF1=-0.0007, one-sided 95% lower bound=-0.0021 (t-bound -0.0029), Holm p=0.0008, K=5
+   V6-RF-RFE  bootstrap non-inferiority of FARI vs RFE (margin 0.01, Holm-adjusted p < 0.05)    PASS mean dF1=-0.0004, one-sided 95% lower bound=-0.0027 (t-bound -0.0035), Holm p=0.0008, K=5
+ V6-XGB-Full bootstrap non-inferiority of FARI vs Full (margin 0.01, Holm-adjusted p < 0.05)    PASS mean dF1=-0.0019, one-sided 95% lower bound=-0.0041 (t-bound -0.0051), Holm p=0.0008, K=5
+  V6-XGB-RFE  bootstrap non-inferiority of FARI vs RFE (margin 0.01, Holm-adjusted p < 0.05)    PASS mean dF1=+0.0017, one-sided 95% lower bound=-0.0001 (t-bound -0.0010), Holm p=0.0008, K=5

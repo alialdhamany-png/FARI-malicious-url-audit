@@ -1,0 +1,29 @@
+{
+  "data": "urls_40k.csv",
+  "label": "label",
+  "synthetic": false,
+  "outer": 5,
+  "inner": 3,
+  "max_audit": 20000,
+  "fari_scale": "rank",
+  "quick": true,
+  "seed": 42,
+  "jobs": 5,
+  "out": "results_40k",
+  "alpha": 0.05,
+  "ci_level": 0.95,
+  "boot_B": 2000,
+  "feature_boot_B": 500,
+  "ci_cap": 5000,
+  "no_feature_ci": false,
+  "n_rows": 40000,
+  "n_features": 64,
+  "class_labels": {
+    "0": "0",
+    "1": "3",
+    "2": "2",
+    "3": "1"
+  },
+  "ci_method": "percentile bootstrap",
+  "kw_holm_family": "features within each outer fold"
+}

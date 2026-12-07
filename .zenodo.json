@@ -1,0 +1,8 @@
+{
+  "title": "FARI: Feature Audit and Redundancy Index - code and reduced-run results",
+  "upload_type": "software",
+  "creators": [{"name": "Aldahmani, Ali"}],
+  "license": "MIT",
+  "keywords": ["malicious URL detection", "feature audit", "nested cross-validation", "Kruskal-Wallis", "Cliff's delta"],
+  "description": "Code for the FARI non-parametric feature audit and the nested cross-validation pipeline, validation tests, and the outputs of the reduced run (N = 40,000, 5 x 3 nested CV, 50 trees) reported in the manuscript."
+}
