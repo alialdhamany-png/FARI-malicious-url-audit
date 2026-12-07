@@ -2,13 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "FARI: Feature Audit and Redundancy Index - code and reduced-run results"
 type: software
-authors:
-  - family-names: "Aldahmani"
-    given-names: "Ali"
+authors: [{family-names: "Aldahmani", given-names: "Ali"}]
 license: MIT
+doi: 10.5281/zenodo.24935101
+repository-code: "https://github.com/alialdhamany-png/FARI-malicious-url-audit"
 date-released: "2026-12-07"
-keywords:
-  - malicious URL detection
-  - feature audit
-  - nested cross-validation
-  - non-parametric statistics
+keywords: ["malicious URL detection", "feature audit", "nested cross-validation", "non-parametric statistics"]
